@@ -1,7 +1,7 @@
-# Graph Report - Selenium_experiments  (2026-11-30)
+# Graph Report - Selenium_experiments  (2026-12-07)
 
 ## Corpus Check
-- Corpus is ~13,350 words - fits in a single context window. You may not need a graph.
+- Corpus is ~13,598 words - fits in a single context window. You may not need a graph.
 
 ## Summary
 - 34 nodes · 32 edges · 4 communities (0 shown, 4 thin omitted)
